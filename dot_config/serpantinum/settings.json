@@ -1,0 +1,245 @@
+{
+  "general": {
+    "language": "en",
+    "avatarPath": "",
+    "muteSfx": false,
+    "autoUpdate": true,
+    "weatherInterval": 30,
+    "weatherUnit": "metric",
+    "location": {
+      "ip": "216.63.189.221",
+      "latitude": 35.71126,
+      "longitude": -78.61417,
+      "city": "Garner",
+      "region": "North Carolina",
+      "region_code": "NC",
+      "country_name": "United States",
+      "country_code": "US",
+      "postal": "27529",
+      "timezone": "America/New_York",
+      "utc_offset": "-0500",
+      "currency": "USD",
+      "languages": "en-US,es-US,haw,fr",
+      "asn": "AS7018",
+      "org": "AT&T Enterprises, LLC",
+      "source": "ipapi.co",
+      "updated_at": 1796599252
+    }
+  },
+  "syspanel": {
+    "clipExpandProgress": 0,
+    "clipExpanded": false,
+    "clipState": 1
+  },
+  "bar": {
+    "position": "top",
+    "width": 100,
+    "height": 40,
+    "opacity": 100,
+    "style": "fill",
+    "time": {
+      "format": "HH:mm:ss"
+    },
+    "autohide": false,
+    "autohideTimeout": 1000,
+    "modules": {
+      "left": [
+        "left",
+        "workspaces",
+        "media"
+      ],
+      "center": [
+        [
+          "timedate",
+          "info",
+          "weather"
+        ]
+      ],
+      "right": [
+        "tray",
+        [
+          "kb",
+          "wifi",
+          "bt",
+          "vol",
+          "bat"
+        ]
+      ]
+    }
+  },
+  "theme": {
+    "fontFamily": "Adwaita Mono",
+    "borderRadius": 4,
+    "activePreset": "Abyssal",
+    "matugen": false,
+    "mode": "dark",
+    "colors": {
+      "base": "#000000",
+      "mantle": "#000000",
+      "crust": "#000000",
+      "surface0": "#0d0d1a",
+      "surface1": "#141429",
+      "surface2": "#1a1a33",
+      "overlay0": "#333366",
+      "overlay1": "#333399",
+      "overlay2": "#666699",
+      "subtext0": "#669999",
+      "subtext1": "#928f99",
+      "text": "#ccffff",
+      "lavender": "#9999ff",
+      "blue": "#0099cc",
+      "sapphire": "#0099ff",
+      "sky": "#66cccc",
+      "teal": "#669999",
+      "green": "#00ccff",
+      "yellow": "#3366cc",
+      "peach": "#6699ff",
+      "maroon": "#9999ff",
+      "red": "#6666cc",
+      "mauve": "#9999ff",
+      "pink": "#0066ff",
+      "flamingo": "#000000",
+      "rosewater": "#f2d5cf"
+    },
+    "apps": [
+      "btop",
+      "cava",
+      "fastfetch",
+      "firefox",
+      "ghostty",
+      "gtk",
+      "kitty",
+      "obsidian",
+      "qt",
+      "starship",
+      "vscode",
+      "yazi"
+    ],
+    "elementOpacity": 87
+  },
+  "idle": {
+    "enabled": true,
+    "actions": {
+      "dim": {
+        "id": "dim",
+        "timeout": 150,
+        "enabled": true,
+        "respectInhibitors": true,
+        "mprisInhibit": true,
+        "command": "",
+        "resumeCommand": "",
+        "isCustom": false
+      },
+      "dpms": {
+        "id": "dpms",
+        "timeout": 450,
+        "enabled": true,
+        "respectInhibitors": true,
+        "mprisInhibit": true,
+        "command": "",
+        "resumeCommand": "",
+        "isCustom": false
+      },
+      "lock": {
+        "id": "lock",
+        "timeout": 300,
+        "enabled": true,
+        "respectInhibitors": true,
+        "mprisInhibit": true,
+        "command": "",
+        "resumeCommand": "",
+        "isCustom": false
+      },
+      "suspend": {
+        "id": "suspend",
+        "timeout": 600,
+        "enabled": true,
+        "respectInhibitors": true,
+        "mprisInhibit": true,
+        "command": "",
+        "resumeCommand": "",
+        "isCustom": false
+      }
+    }
+  },
+  "notifications": {
+    "dnd": false,
+    "position": "top right",
+    "sound": true,
+    "soundFile": "/home/evilspades/.local/share/serpantinum/versions/2.7.2-6fdc796130eb/src/assets/sounds/notifications/Botanica.wav",
+    "defaultStyle": "material",
+    "screenshotStyle": "material",
+    "weatherStyle": "material",
+    "batteryStyle": "material",
+    "updateStyle": "material"
+  },
+  "display": {
+    "monitors": {
+      "eDP-1": {
+        "enabled": false,
+        "scale": 1.25
+      }
+    }
+  },
+  "dock": {
+    "enabled": true,
+    "position": "bottom",
+    "onTop": true,
+    "elementSize": 44,
+    "floating": false,
+    "background": true,
+    "exclusive": false,
+    "autohide": false,
+    "smartAutohide": true,
+    "autohideTimeout": 1000,
+    "editing": false,
+    "apps": [
+      {
+        "name": "Kitty",
+        "comment": "Fast, feature-rich, GPU based terminal",
+        "desktop_id": "kitty",
+        "icon": "kitty"
+      },
+      {
+        "name": "Files",
+        "comment": "Access and organize files",
+        "desktop_id": "ski",
+        "icon": "ski"
+      },
+      {
+        "name": "Brave",
+        "comment": "Access the Internet",
+        "desktop_id": "brave-browser",
+        "icon": "brave-desktop"
+      },
+      {
+        "name": "Anki",
+        "comment": "An intelligent spaced-repetition memory training program",
+        "desktop_id": "anki",
+        "icon": "anki"
+      }
+    ],
+    "overrideBoundsCorrection": false,
+    "enableScrolling": false,
+    "visibleElements": 7,
+    "scrollingElements": 7,
+    "maxVisibleElements": 7,
+    "maxElements": 7,
+    "hoverScale": 120,
+    "cascadeScale": false,
+    "iconsOnly": false,
+    "focusRunning": true,
+    "showRunningIndicators": true,
+    "showRunningApps": false,
+    "runningScope": "auto"
+  },
+  "wallpaperDir": "/home/evilspades/.local/share/wallpaper/",
+  "lockscreen": {
+    "promptBackdropMode": "wallpaper"
+  },
+  "wallpaperSearchProvider": "wallhaven",
+  "launcher": {
+    "position": "bottom"
+  }
+}
+
