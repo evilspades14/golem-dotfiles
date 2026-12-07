@@ -1,16 +1,19 @@
-@define-color accent_color #85d2e7;
-@define-color accent_fg_color #003640;
-@define-color accent_bg_color #85d2e7;
-@define-color window_bg_color #101415;
-@define-color window_fg_color #e0e3e4;
-@define-color headerbar_bg_color #101415;
-@define-color headerbar_fg_color #e0e3e4;
-@define-color popover_bg_color #101415;
-@define-color popover_fg_color #e0e3e4;
-@define-color view_bg_color #101415;
-@define-color view_fg_color #e0e3e4;
-@define-color card_bg_color #101415;
-@define-color card_fg_color #e0e3e4;
+/* >>> serpantinum theme >>> */
+@import url("serpantinum.css");
+/* <<< serpantinum theme <<< */
+@define-color accent_color #b3a1ff;
+@define-color accent_fg_color #320093;
+@define-color accent_bg_color #b3a1ff;
+@define-color window_bg_color #060014;
+@define-color window_fg_color #efdfff;
+@define-color headerbar_bg_color #060014;
+@define-color headerbar_fg_color #efdfff;
+@define-color popover_bg_color #060014;
+@define-color popover_fg_color #efdfff;
+@define-color view_bg_color #060014;
+@define-color view_fg_color #efdfff;
+@define-color card_bg_color #060014;
+@define-color card_fg_color #efdfff;
 @define-color sidebar_bg_color @window_bg_color;
 @define-color sidebar_fg_color @window_fg_color;
 @define-color sidebar_border_color @window_bg_color;
